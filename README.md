@@ -1,9 +1,7 @@
 # HousingAustralia
 
-## Brisbane first-home purchase planner
-
 [Download the editable Brisbane First Home
-Planner](Brisbane%20First%20Home%20Planner.xlsx). It compares Queensland
+Planner](Brisbane_First_Home_Planner.xlsx). It compares Queensland
 first-home concessions, mortgage quotes, deposit sizes, offset and savings
 allocations, repayments, and buying now versus waiting. Blue cells are inputs.
 Begin on the **Start** sheet, then update **Setup**, **Savings**, and
