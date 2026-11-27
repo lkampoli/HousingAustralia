@@ -1,15 +1,24 @@
 # HousingAustralia
 
-[Download the editable Brisbane First Home
-Planner](Brisbane_First_Home_Planner.xlsx). It compares Queensland
-first-home concessions, mortgage quotes, deposit sizes, offset and savings
-allocations, repayments, and buying now versus waiting. Blue cells are inputs.
-Begin on the **Start** sheet, then update **Setup**, **Savings**, and
-**Offers** with your current figures and written lender quotes.
+A Brisbane first-home planner for an owner-occupied purchase from **April 2027**. The household scenario uses gross salaries of **$142,000 and $82,500**, combined monthly spending of **$1,000** before the mortgage, and at least a year living in the home.
 
-The initial scenario uses a $750,000 established home, $300,000 cash, a 20%
-deposit, and illustrative savings, household-cost and reserve assumptions. In
-that scenario the model estimates a $600,000 mortgage and $129,225 remaining
-after purchase costs. Published lender rates and government rules are
-time-sensitive. Check the linked primary sources in the workbook and confirm
-all eligibility, fees and loan terms before relying on an estimate.
+| Start here | What it contains |
+|---|---|
+| [Illustrated summary (PDF)](figures/brisbane_strategy.pdf) | Two pages comparing mortgage strategies, April versus May, and the effect of length of stay. |
+| [Plain-language guide](INFO.md) | How to read the deposit, offset, payoff and stress-test figures. |
+| [Detailed analysis](tmp1.md) | Cash at settlement, price thresholds, one-income cases, assumptions and official sources. |
+| [Editable April planner](Brisbane_First_Home_Planner_v2.xlsx) | The figures behind the report. Begin on **Start** and use **PurchasePlan** to see the cash available on each date. |
+
+For the $750,000 established-home example, five months of saving gives a projected **$369,734** on 27 April. After the 20% deposit and purchase costs, that leaves **$198,959** for the offset.
+
+## Using and rebuilding the planner
+
+Open the April workbook in Excel or LibreOffice to change **Setup**, **Savings** or **Offers** and recalculate the formula sheets. **Sweep**, **Sensitivity**, **Scenarios**, **RentVsBuy**, **Runway** and **Audit** are snapshots. Regenerate them when their inputs change.
+
+1. From the repository directory, run `python3 extend_planner.py --april-plan` to reproduce the supplied April scenario. To use your own inputs, save your edited April workbook under a separate name such as `my_plan.xlsx`, then run `python3 extend_planner.py my_plan.xlsx`. Both commands write `Brisbane_First_Home_Planner_v2.xlsx` and use `openpyxl`.
+2. Open the generated workbook in Excel or LibreOffice, recalculate the formulas and save it as an XLSX file. The plotting script reads the saved formula results.
+3. Run `python3 plot_strategy.py` with `matplotlib` and `openpyxl` installed. It writes both PNG charts and the two-page PDF in `figures/`.
+
+## Original template
+
+The original workbook compares Queensland first-home concessions, mortgage quotes, deposit sizes, offset and savings allocations, repayments, and purchase timing. Its $129,225 remaining cash uses the $300,000 starting balance before any additional savings to April. Blue cells are inputs. [Download the original template](Brisbane_First_Home_Planner.xlsx)
