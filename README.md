@@ -4,6 +4,7 @@ A Brisbane first-home planner for an owner-occupied purchase from **April 2027**
 
 | Start here | What it contains |
 |---|---|
+| [Interactive planner (version 4)](app/planner.html) | Open in a browser to compare homes, loans and risks live. See [its guide](app/README.md) for what changed and why. |
 | [Illustrated summary (PDF)](figures/brisbane_strategy.pdf) | Two pages comparing mortgage strategies, April versus May, and the effect of length of stay. |
 | [Plain-language guide](INFO.md) | How to read the deposit, offset, payoff and stress-test figures. |
 | [Detailed analysis](tmp1.md) | Cash at settlement, price thresholds, one-income cases, assumptions and official sources. |

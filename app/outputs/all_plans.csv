@@ -1,0 +1,232 @@
+home,price,plan,deposit_pct,funding,loan_type,passes,fails,score,months_to_mortgage_free,total_interest,loan,duty,lmi,upfront_cash,left_after_settlement,loan_payment_month,home_costs_month,lowest_cash_in_pay_cut,runway_months,wealth_at_end,vs_renting
+"30/18 Magellan Rd, Springwood",575000,"20% deposit, variable with offset",20,own,var,True,,90.6,27,15751,460000,0,0,124058,218506,2892,667,216450,35.7,2248347,31057
+"30/18 Magellan Rd, Springwood",575000,"25% deposit, variable with offset",25,own,var,True,,90.5,27,15751,431250,0,0,152808,189756,2712,667,188784,32.1,2248347,31057
+"30/18 Magellan Rd, Springwood",575000,"30% deposit, variable with offset",30,own,var,True,,90.4,27,15487,402500,0,0,181558,161006,2504,667,161006,28.4,2248754,31464
+"30/18 Magellan Rd, Springwood",575000,"5% deposit, 5% Deposit Scheme, variable with offset",5,fhbg,var,True,,90.4,27,16813,546250,0,0,37808,304756,3579,667,298578,44.3,2246710,29420
+"30/18 Magellan Rd, Springwood",575000,"10% deposit, 5% Deposit Scheme, variable with offset",10,fhbg,var,True,,90.3,27,16281,517500,0,0,66558,276006,3322,667,271371,41.8,2247531,30241
+"30/18 Magellan Rd, Springwood",575000,"35% deposit, variable with offset",35,own,var,True,,90.3,27,15487,373750,0,0,210308,132256,2326,667,132256,24.1,2248754,31464
+"30/18 Magellan Rd, Springwood",575000,"15% deposit, 5% Deposit Scheme, variable with offset",15,fhbg,var,True,,90.2,27,16281,488750,0,0,95308,247256,3138,667,243729,38.7,2247531,30241
+"30/18 Magellan Rd, Springwood",575000,"40% deposit, variable with offset",40,own,var,True,,90.2,27,15487,345000,0,0,239058,103506,2147,667,103506,19.5,2248754,31464
+"30/18 Magellan Rd, Springwood",575000,"20% deposit, split loan",20,own,split,True,,89.4,27,33986,460000,0,0,124058,218506,2873,667,216565,35.9,2234250,16960
+"30/18 Magellan Rd, Springwood",575000,"25% deposit, split loan",25,own,split,True,,89.3,27,32396,431250,0,0,152808,189756,2694,667,188893,32.2,2235290,18000
+"30/18 Magellan Rd, Springwood",575000,"30% deposit, split loan",30,own,split,True,,89.3,27,30425,402500,0,0,181558,161006,2488,667,161006,28.5,2237008,19718
+"30/18 Magellan Rd, Springwood",575000,"35% deposit, split loan",35,own,split,True,,89.2,27,28948,373750,0,0,210308,132256,2310,667,132256,24.1,2237947,20657
+"30/18 Magellan Rd, Springwood",575000,"15% deposit, variable with offset",15,own,var,True,,89.2,28,16995,493912,0,5162,95308,247256,3171,667,243530,38.4,2238490,21200
+"30/18 Magellan Rd, Springwood",575000,"40% deposit, split loan",40,own,split,True,,89.1,27,27531,345000,0,0,239058,103506,2132,667,103506,19.5,2238843,21554
+"30/18 Magellan Rd, Springwood",575000,"10% deposit, variable with offset",10,own,var,True,,88.6,28,18007,529797,0,12297,66558,276006,3401,667,270898,41.2,2225987,8698
+"30/18 Magellan Rd, Springwood",575000,"10% deposit, 5% Deposit Scheme, split loan",10,fhbg,split,True,,87.8,28,38648,517500,0,0,66558,276006,3300,667,271502,42.0,2230143,12853
+"30/18 Magellan Rd, Springwood",575000,"15% deposit, split loan",15,own,split,True,,87.8,28,37482,493912,0,5162,95308,247256,3150,667,243655,38.6,2222595,5305
+"30/18 Magellan Rd, Springwood",575000,"15% deposit, 5% Deposit Scheme, split loan",15,fhbg,split,True,,87.8,28,36835,488750,0,0,95308,247256,3117,667,243852,38.8,2231386,14096
+"30/18 Magellan Rd, Springwood",575000,"5% deposit, 5% Deposit Scheme, split loan",5,fhbg,split,True,,87.8,28,41800,546250,0,0,37808,304756,3556,667,298718,44.4,2226923,9633
+"30/18 Magellan Rd, Springwood",575000,"40% deposit, fixed loan",40,own,fix,True,,86.8,28,61803,345000,0,0,239058,103506,2111,667,103506,19.6,2216118,-1172
+"30/18 Magellan Rd, Springwood",575000,"35% deposit, fixed loan",35,own,fix,True,,86.8,28,67194,373750,0,0,210308,132256,2287,667,131621,24.1,2212461,-4829
+"30/18 Magellan Rd, Springwood",575000,"30% deposit, fixed loan",30,own,fix,True,,86.7,28,72584,402500,0,0,181558,161006,2463,667,159735,28.4,2208804,-8486
+"30/18 Magellan Rd, Springwood",575000,"10% deposit, split loan",10,own,split,True,,86.2,29,39956,529797,0,12297,66558,276006,3379,667,271032,41.4,2209364,-7926
+"30/18 Magellan Rd, Springwood",575000,"5% deposit, variable with offset",5,own,var,True,,85.5,30,20365,570055,0,23805,37808,304756,3735,667,297642,43.1,2204807,-12483
+"30/18 Magellan Rd, Springwood",575000,"25% deposit, fixed loan",25,own,fix,True,,85.4,29,79258,431250,0,0,152808,189756,2667,667,187680,32.2,2203205,-14085
+"30/18 Magellan Rd, Springwood",575000,"20% deposit, fixed loan",20,own,fix,True,,85.4,29,84737,460000,0,0,124058,218506,2844,667,215783,35.9,2199414,-17876
+"30/18 Magellan Rd, Springwood",575000,"15% deposit, 5% Deposit Scheme, fixed loan",15,fhbg,fix,True,,84.5,29,93140,488750,0,0,95308,247256,3086,667,243499,38.9,2191198,-26092
+"30/18 Magellan Rd, Springwood",575000,"10% deposit, 5% Deposit Scheme, fixed loan",10,fhbg,fix,True,,84.4,29,98797,517500,0,0,66558,276006,3268,667,271579,42.2,2187138,-30152
+"30/18 Magellan Rd, Springwood",575000,"5% deposit, split loan",5,own,split,True,,84.0,30,44197,570055,0,23805,37808,304756,3711,667,297788,43.3,2186733,-30557
+"30/18 Magellan Rd, Springwood",575000,"15% deposit, fixed loan",15,own,fix,True,,83.5,30,94156,493912,0,5162,95308,247256,3119,667,243302,38.7,2182155,-35135
+"30/18 Magellan Rd, Springwood",575000,"5% deposit, 5% Deposit Scheme, fixed loan",5,fhbg,fix,True,,83.0,30,107736,546250,0,0,37808,304756,3521,667,299224,44.7,2178112,-39177
+What if: a new townhouse,680000,"20% deposit, variable with offset",20,own,var,True,,81.8,35,27816,544000,0,0,145524,197041,3421,725,197041,29.6,2242819,25529
+What if: a new townhouse,680000,"25% deposit, variable with offset",25,own,var,True,,81.7,35,27816,510000,0,0,179524,163041,3207,725,163041,25.3,2242819,25529
+"30/18 Magellan Rd, Springwood",575000,"10% deposit, fixed loan",10,own,fix,True,,81.7,31,101216,529797,0,12297,66558,276006,3345,667,271110,41.6,2165597,-51693
+What if: a new townhouse,680000,"5% deposit, 5% Deposit Scheme, variable with offset",5,fhbg,var,True,,81.6,35,29752,646000,0,0,43524,299041,4233,725,299041,40.1,2239940,22650
+What if: a new townhouse,680000,"30% deposit, variable with offset",30,own,var,True,,81.6,35,27336,476000,0,0,213524,129041,2962,725,129041,20.9,2243533,26243
+What if: a new townhouse,680000,"10% deposit, 5% Deposit Scheme, variable with offset",10,fhbg,var,True,,81.5,35,28781,612000,0,0,77524,265041,3929,725,265041,37.0,2241384,24095
+What if: a new townhouse,680000,"35% deposit, variable with offset",35,own,var,True,,81.5,35,27336,442000,0,0,247524,95041,2750,725,95041,15.9,2243533,26243
+What if: a new townhouse,680000,"15% deposit, 5% Deposit Scheme, variable with offset",15,fhbg,var,True,,81.4,35,28781,578000,0,0,111524,231041,3711,725,231041,33.3,2241384,24095
+What if: a new townhouse,680000,"20% deposit, split loan",20,own,split,True,,80.8,35,43241,544000,0,0,145524,197041,3398,725,197041,29.8,2232883,15593
+What if: a new townhouse,680000,"25% deposit, split loan",25,own,split,True,,80.7,35,41608,510000,0,0,179524,163041,3185,725,163041,25.4,2233934,16644
+What if: a new townhouse,680000,"30% deposit, split loan",30,own,split,True,,80.7,35,39517,476000,0,0,213524,129041,2942,725,129041,20.9,2235844,18554
+What if: a new townhouse,680000,"35% deposit, split loan",35,own,split,True,,80.6,35,38091,442000,0,0,247524,95041,2732,725,95041,16.0,2236731,19441
+What if: a new townhouse,680000,"10% deposit, 5% Deposit Scheme, split loan",10,fhbg,split,True,,80.3,35,48170,612000,0,0,77524,265041,3903,725,265041,37.2,2228376,11086
+What if: a new townhouse,680000,"15% deposit, 5% Deposit Scheme, split loan",15,fhbg,split,True,,80.3,35,46425,578000,0,0,111524,231041,3686,725,231041,33.4,2229556,12266
+What if: a new townhouse,680000,"15% deposit, variable with offset",15,own,var,True,,80.2,36,30166,585340,0,7340,111524,231041,3758,725,231041,33.1,2228422,11133
+What if: a new townhouse,680000,"5% deposit, 5% Deposit Scheme, split loan",5,fhbg,split,True,,79.2,36,51719,646000,0,0,43524,299041,4205,725,299041,40.2,2224647,7357
+"30/18 Magellan Rd, Springwood",575000,"5% deposit, fixed loan",5,own,fix,True,,79.2,32,112567,570055,0,23805,37808,304756,3675,667,298296,43.6,2136189,-81101
+What if: a new townhouse,680000,"15% deposit, split loan",15,own,split,True,,79.1,36,47258,585340,0,7340,111524,231041,3733,725,231041,33.2,2217110,-180
+What if: a new townhouse,680000,"10% deposit, variable with offset",10,own,var,True,,78.5,37,31806,627790,0,15790,77524,265041,4030,725,265041,36.5,2213487,-3803
+What if: a new townhouse,680000,"35% deposit, fixed loan",35,own,fix,True,,78.0,36,79989,442000,0,0,247524,95041,2704,725,95041,16.0,2209191,-8099
+What if: a new townhouse,680000,"10% deposit, split loan",10,own,split,True,,77.3,37,50023,627790,0,15790,77524,265041,4004,725,265041,36.7,2201562,-15727
+What if: a new townhouse,680000,"30% deposit, fixed loan",30,own,fix,True,,76.9,37,86364,476000,0,0,213524,129041,2912,725,129041,21.0,2204866,-12424
+What if: a new townhouse,680000,"25% deposit, fixed loan",25,own,fix,True,,76.7,37,94265,510000,0,0,179524,163041,3153,725,163041,25.6,2198232,-19058
+What if: a new townhouse,680000,"20% deposit, fixed loan",20,own,fix,True,,76.6,37,100745,544000,0,0,145524,197041,3364,725,197041,29.9,2193748,-23542
+What if: a new townhouse,680000,"5% deposit, variable with offset",5,own,var,True,,75.9,38,36398,678482,0,32482,43524,299041,4446,725,299041,39.0,2182178,-35112
+What if: house and land package,745000,"20% deposit, variable with offset",20,own,var,True,,75.4,41,27289,596000,0,0,156941,185624,3748,558,185624,27.3,2240238,22948
+What if: house and land package,745000,"25% deposit, variable with offset",25,own,var,True,,75.2,41,27289,558750,0,0,194191,148374,3513,558,148374,22.6,2240238,22948
+What if: house and land package,745000,"5% deposit, 5% Deposit Scheme, variable with offset",5,fhbg,var,True,,75.2,41,29182,707750,0,0,45191,297374,4638,558,297374,38.6,2237496,20206
+What if: house and land package,745000,"10% deposit, 5% Deposit Scheme, variable with offset",10,fhbg,var,True,,75.1,41,28232,670500,0,0,82441,260124,4304,558,260124,35.3,2238872,21582
+What if: house and land package,745000,"30% deposit, variable with offset",30,own,var,True,,75.1,41,26819,521500,0,0,231441,111124,3245,558,111124,17.6,2240918,23628
+What if: house and land package,745000,"15% deposit, 5% Deposit Scheme, variable with offset",15,fhbg,var,True,,75.0,41,28232,633250,0,0,119691,222874,4065,558,222874,31.3,2238872,21582
+What if: house and land package,745000,"35% deposit, variable with offset",35,own,var,True,,75.0,41,26819,484250,0,0,268691,73874,3013,558,73874,12.2,2240918,23628
+What if: a new townhouse,680000,"15% deposit, 5% Deposit Scheme, fixed loan",15,fhbg,fix,True,,74.6,38,110701,578000,0,0,111524,231041,3650,725,231041,33.6,2184006,-33284
+What if: a new townhouse,680000,"10% deposit, 5% Deposit Scheme, fixed loan",10,fhbg,fix,True,,74.5,38,117391,612000,0,0,77524,265041,3864,725,265041,37.4,2179205,-38085
+What if: a new townhouse,680000,"40% deposit, variable with offset",40,own,var,True,,74.3,35,27336,408000,0,0,281524,61041,2539,725,61041,10.6,2243533,26243
+What if: house and land package,745000,"30% deposit, split loan",30,own,split,True,,73.9,41,45343,521500,0,0,231441,111124,3223,558,111124,17.7,2228581,11291
+What if: house and land package,745000,"35% deposit, split loan",35,own,split,True,,73.8,41,43334,484250,0,0,268691,73874,2993,558,73874,12.2,2229800,12510
+What if: a new townhouse,680000,"40% deposit, split loan",40,own,split,True,,73.7,35,36749,408000,0,0,281524,61041,2522,725,61041,10.6,2237562,20272
+What if: a new townhouse,680000,"5% deposit, split loan",5,own,split,True,,73.6,39,55555,678482,0,32482,43524,299041,4417,725,299041,39.1,2169378,-47912
+What if: house and land package,745000,"15% deposit, variable with offset",15,own,var,True,,73.6,42,30119,642451,0,9201,119691,222874,4124,558,222874,31.0,2222862,5572
+What if: a new townhouse,680000,"15% deposit, fixed loan",15,own,fix,True,,73.4,39,112145,585340,0,7340,111524,231041,3696,725,231041,33.4,2171149,-46141
+What if: a new townhouse,680000,"5% deposit, 5% Deposit Scheme, fixed loan",5,fhbg,fix,True,,73.0,39,127980,646000,0,0,43524,299041,4164,725,299041,40.5,2168505,-48785
+What if: house and land package,745000,"20% deposit, split loan",20,own,split,True,,73.0,42,50370,596000,0,0,156941,185624,3723,558,185624,27.4,2224823,7533
+What if: house and land package,745000,"25% deposit, split loan",25,own,split,True,,72.9,42,48111,558750,0,0,194191,148374,3490,558,148374,22.7,2226237,8947
+What if: house and land package,745000,"10% deposit, 5% Deposit Scheme, split loan",10,fhbg,split,True,,72.5,42,56854,670500,0,0,82441,260124,4276,558,260124,35.5,2219275,1986
+What if: house and land package,745000,"15% deposit, 5% Deposit Scheme, split loan",15,fhbg,split,True,,72.4,42,54293,633250,0,0,119691,222874,4039,558,222874,31.4,2220956,3667
+What if: house and land package,745000,"5% deposit, 5% Deposit Scheme, split loan",5,fhbg,split,True,,72.4,42,61402,707750,0,0,45191,297374,4607,558,297374,38.8,2214783,-2506
+What if: house and land package,745000,"10% deposit, variable with offset",10,own,var,True,,71.9,43,31863,687799,0,17299,82441,260124,4415,558,260124,34.8,2208715,-8575
+What if: a new townhouse,680000,"40% deposit, fixed loan",40,own,fix,True,,71.5,36,73615,408000,0,0,281524,61041,2496,725,61041,10.7,2213516,-3774
+What if: a new townhouse,680000,"10% deposit, fixed loan",10,own,fix,True,,71.4,40,120497,627790,0,15790,77524,265041,3964,725,265041,36.9,2151545,-65745
+What if: house and land package,745000,"15% deposit, split loan",15,own,split,True,,71.1,43,55655,642451,0,9201,119691,222874,4097,558,222874,31.1,2205576,-11714
+What if: house and land package,745000,"35% deposit, fixed loan",35,own,fix,True,,70.0,43,94459,484250,0,0,268691,73874,2963,558,73874,12.3,2197183,-20107
+What if: house and land package,745000,"30% deposit, fixed loan",30,own,fix,True,,69.9,43,101443,521500,0,0,231441,111124,3191,558,111124,17.8,2192671,-24618
+What if: house and land package,745000,"25% deposit, fixed loan",25,own,fix,True,,69.6,43,110209,558750,0,0,194191,148374,3455,558,148374,22.8,2185584,-31706
+What if: house and land package,745000,"10% deposit, split loan",10,own,split,True,,69.4,44,59233,687799,0,17299,82441,260124,4386,558,260124,34.9,2190461,-26829
+What if: house and land package,745000,"20% deposit, fixed loan",20,own,fix,True,,68.5,44,117308,596000,0,0,156941,185624,3685,558,185624,27.5,2180907,-36383
+What if: house and land package,745000,"5% deposit, variable with offset",5,own,var,True,,68.2,45,37212,743337,0,35587,45191,297374,4871,558,297374,37.5,2174946,-42344
+What if: house and land package,745000,"15% deposit, 5% Deposit Scheme, fixed loan",15,fhbg,fix,True,,67.6,44,128435,633250,0,0,119691,222874,3998,558,222874,31.6,2170411,-46879
+What if: house and land package,745000,"10% deposit, 5% Deposit Scheme, fixed loan",10,fhbg,fix,True,,66.4,45,135764,670500,0,0,82441,260124,4234,558,260124,35.7,2165403,-51887
+What if: a new townhouse,680000,"5% deposit, fixed loan",5,own,fix,True,,66.3,43,134652,678482,0,32482,43524,299041,4374,725,299041,39.4,2111274,-106015
+What if: house and land package,745000,"15% deposit, fixed loan",15,own,fix,True,,66.2,45,130606,642451,0,9201,119691,222874,4057,558,222874,31.3,2154504,-62786
+What if: house and land package,745000,"5% deposit, 5% Deposit Scheme, fixed loan",5,fhbg,fix,True,,65.9,45,147585,707750,0,0,45191,297374,4562,558,297374,39.0,2153907,-63383
+What if: house and land package,745000,"5% deposit, split loan",5,own,split,True,,65.5,46,66373,743337,0,35587,45191,297374,4839,558,297374,37.7,2155322,-61968
+What if: house and land package,745000,"10% deposit, fixed loan",10,own,fix,True,,63.2,47,139877,687799,0,17299,82441,260124,4343,558,260124,35.1,2135454,-81835
+What if: house and land package,745000,"5% deposit, fixed loan",5,own,fix,True,,57.9,50,156362,743337,0,35587,45191,297374,4792,558,297374,37.9,2091841,-125449
+"3 Brisbane St, Kingston",775000,"20% deposit, variable with offset",20,own,var,True,,54.7,51,62038,620000,15520,0,180510,162055,3898,1088,151390,20.2,2051110,-166180
+"3 Brisbane St, Kingston",775000,"25% deposit, variable with offset",25,own,var,True,,54.6,51,62038,581250,15520,0,219260,123305,3655,1088,114102,15.8,2051110,-166180
+"3 Brisbane St, Kingston",775000,"20% deposit, split loan",20,own,split,True,,54.2,51,64600,620000,15520,0,180510,162055,3873,1088,151546,20.3,2050448,-166842
+"3 Brisbane St, Kingston",775000,"25% deposit, split loan",25,own,split,True,,54.0,51,63815,581250,15520,0,219260,123305,3630,1088,114248,15.8,2050899,-166391
+"3 Brisbane St, Kingston",775000,"10% deposit, 5% Deposit Scheme, variable with offset",10,fhbg,var,True,,53.3,52,64321,697500,15520,0,103010,239555,4478,1088,225415,27.9,2047953,-169337
+"3 Brisbane St, Kingston",775000,"5% deposit, 5% Deposit Scheme, variable with offset",5,fhbg,var,True,,53.3,52,66636,736250,15520,0,64260,278305,4824,1088,262085,31.2,2044760,-172530
+"3 Brisbane St, Kingston",775000,"15% deposit, 5% Deposit Scheme, variable with offset",15,fhbg,var,True,,53.2,52,64321,658750,15520,0,141760,200805,4229,1088,188157,24.1,2047953,-169337
+"3 Brisbane St, Kingston",775000,"10% deposit, 5% Deposit Scheme, split loan",10,fhbg,split,True,,52.7,52,68952,697500,15520,0,103010,239555,4448,1088,225591,28.1,2045922,-171368
+"3 Brisbane St, Kingston",775000,"5% deposit, 5% Deposit Scheme, split loan",5,fhbg,split,True,,52.6,52,72618,736250,15520,0,64260,278305,4793,1088,262273,31.3,2041707,-175583
+"3 Brisbane St, Kingston",775000,"15% deposit, 5% Deposit Scheme, split loan",15,fhbg,split,True,,52.6,52,67896,658750,15520,0,141760,200805,4201,1088,188324,24.2,2046579,-170711
+"3 Brisbane St, Kingston",775000,"15% deposit, variable with offset",15,own,var,True,,51.7,53,67239,668321,15520,9571,141760,200805,4290,1088,187789,23.8,2030743,-186547
+"3 Brisbane St, Kingston",775000,"15% deposit, split loan",15,own,split,True,,51.1,53,70268,668321,15520,9571,141760,200805,4262,1088,187958,23.9,2029757,-187533
+"3 Brisbane St, Kingston",775000,"25% deposit, fixed loan",25,own,fix,True,,50.2,53,112446,581250,15520,0,219260,123305,3594,1088,112043,15.6,2019099,-198190
+"3 Brisbane St, Kingston",775000,"10% deposit, variable with offset",10,own,var,True,,50.0,54,69868,715496,15520,17996,103010,239555,4593,1088,224722,27.5,2015581,-201709
+"3 Brisbane St, Kingston",775000,"30% deposit, variable with offset",30,own,var,True,,49.8,51,60907,542500,15520,0,258010,84555,3376,1088,77027,11.1,2052675,-164614
+"3 Brisbane St, Kingston",775000,"30% deposit, split loan",30,own,split,True,,49.6,51,61996,542500,15520,0,258010,84555,3353,1088,77163,11.1,2052877,-164413
+"3 Brisbane St, Kingston",775000,"10% deposit, split loan",10,own,split,True,,49.4,54,73402,715496,15520,17996,103010,239555,4563,1088,224903,27.6,2014327,-202963
+"11/133 Chatswood Rd, Daisy Hill",790000,"20% deposit, variable with offset",20,own,var,True,,49.1,54,68971,632000,19665,0,187701,154864,3974,1252,142742,18.5,2006032,-211258
+"3 Brisbane St, Kingston",775000,"20% deposit, fixed loan",20,own,fix,True,,49.0,54,120080,620000,15520,0,180510,162055,3834,1088,149921,20.2,2013931,-203359
+"11/133 Chatswood Rd, Daisy Hill",790000,"25% deposit, variable with offset",25,own,var,True,,49.0,54,68971,592500,19665,0,227201,115364,3726,1252,104733,14.0,2006032,-211258
+"11/133 Chatswood Rd, Daisy Hill",790000,"20% deposit, split loan",20,own,split,True,,48.7,54,70162,632000,19665,0,187701,154864,3947,1252,142901,18.6,2006284,-211006
+"11/133 Chatswood Rd, Daisy Hill",790000,"25% deposit, split loan",25,own,split,True,,48.5,54,69484,592500,19665,0,227201,115364,3701,1252,104881,14.1,2006659,-210631
+"31 Brandon St, Marsden",810000,"20% deposit, variable with offset",20,own,var,True,,48.2,56,74616,648000,22300,0,194429,148135,4075,1058,136592,17.9,2027512,-189778
+"3 Brisbane St, Kingston",775000,"15% deposit, 5% Deposit Scheme, fixed loan",15,fhbg,fix,True,,48.1,54,132170,658750,15520,0,141760,200805,4159,1088,187278,24.2,2002438,-214852
+"31 Brandon St, Marsden",810000,"25% deposit, variable with offset",25,own,var,True,,48.0,56,74616,607500,22300,0,234929,107635,3820,1058,97620,13.2,2027512,-189778
+"31 Brandon St, Marsden",810000,"10% deposit, 5% Deposit Scheme, variable with offset",10,fhbg,var,True,,47.8,56,77409,729000,22300,0,113429,229135,4680,1058,213960,26.0,2023729,-193561
+"31 Brandon St, Marsden",810000,"5% deposit, 5% Deposit Scheme, variable with offset",5,fhbg,var,True,,47.7,56,80234,769500,22300,0,72929,269635,5042,1058,252286,29.3,2019902,-197388
+"11/133 Chatswood Rd, Daisy Hill",790000,"10% deposit, 5% Deposit Scheme, variable with offset",10,fhbg,var,True,,47.7,55,71542,711000,19665,0,108701,233864,4564,1252,218200,26.2,2002529,-214760
+"11/133 Chatswood Rd, Daisy Hill",790000,"5% deposit, 5% Deposit Scheme, variable with offset",5,fhbg,var,True,,47.7,55,74146,750500,19665,0,69201,273364,4918,1252,255580,29.5,1998986,-218303
+"31 Brandon St, Marsden",810000,"20% deposit, split loan",20,own,split,True,,47.7,56,75082,648000,22300,0,194429,148135,4047,1058,136755,18.0,2028256,-189033
+"31 Brandon St, Marsden",810000,"15% deposit, 5% Deposit Scheme, variable with offset",15,fhbg,var,True,,47.6,56,77409,688500,22300,0,153929,188635,4420,1058,175020,21.9,2023729,-193561
+"11/133 Chatswood Rd, Daisy Hill",790000,"15% deposit, 5% Deposit Scheme, variable with offset",15,fhbg,var,True,,47.6,55,71542,671500,19665,0,148201,194364,4311,1252,180221,22.4,2002529,-214760
+"31 Brandon St, Marsden",810000,"25% deposit, split loan",25,own,split,True,,47.5,56,74545,607500,22300,0,234929,107635,3794,1058,97773,13.3,2028538,-188752
+"31 Brandon St, Marsden",810000,"10% deposit, 5% Deposit Scheme, split loan",10,fhbg,split,True,,47.3,56,79382,729000,22300,0,113429,229135,4649,1058,214145,26.1,2023550,-193740
+"11/133 Chatswood Rd, Daisy Hill",790000,"10% deposit, 5% Deposit Scheme, split loan",10,fhbg,split,True,,47.2,55,74457,711000,19665,0,108701,233864,4534,1252,218380,26.4,2001688,-215601
+"31 Brandon St, Marsden",810000,"15% deposit, 5% Deposit Scheme, split loan",15,fhbg,split,True,,47.1,56,78561,688500,22300,0,153929,188635,4391,1058,175194,22.0,2024039,-193251
+"11/133 Chatswood Rd, Daisy Hill",790000,"5% deposit, 5% Deposit Scheme, split loan",5,fhbg,split,True,,47.1,55,78151,750500,19665,0,69201,273364,4886,1252,255771,29.6,1997351,-219939
+"11/133 Chatswood Rd, Daisy Hill",790000,"15% deposit, 5% Deposit Scheme, split loan",15,fhbg,split,True,,47.1,55,73490,671500,19665,0,148201,194364,4282,1252,180391,22.5,2002278,-215012
+"3 Brisbane St, Kingston",775000,"10% deposit, 5% Deposit Scheme, fixed loan",10,fhbg,fix,True,,46.9,55,140096,697500,15520,0,103010,239555,4404,1088,225125,28.2,1996884,-220406
+"31 Brandon St, Marsden",810000,"5% deposit, 5% Deposit Scheme, split loan",5,fhbg,split,True,,46.1,57,83192,769500,22300,0,72929,269635,5009,1058,252483,29.5,2019028,-198261
+"31 Brandon St, Marsden",810000,"15% deposit, variable with offset",15,own,var,True,,46.1,57,80796,698504,22300,10004,153929,188635,4484,1058,174635,21.7,2005653,-211636
+"11/133 Chatswood Rd, Daisy Hill",790000,"15% deposit, variable with offset",15,own,var,True,,46.1,56,74737,681257,19665,9757,148201,194364,4373,1252,179845,22.1,1984929,-232361
+"3 Brisbane St, Kingston",775000,"5% deposit, variable with offset",5,own,var,True,,46.0,56,78803,773270,15520,37020,64260,278305,5067,1088,260629,30.1,1977519,-239771
+"31 Brandon St, Marsden",810000,"15% deposit, split loan",15,own,split,True,,45.6,57,81505,698504,22300,10004,153929,188635,4455,1058,174812,21.8,2006275,-211015
+"11/133 Chatswood Rd, Daisy Hill",790000,"15% deposit, split loan",15,own,split,True,,45.6,56,76208,681257,19665,9757,148201,194364,4345,1252,180018,22.2,1985013,-232277
+"3 Brisbane St, Kingston",775000,"15% deposit, fixed loan",15,own,fix,True,,45.6,56,134986,668321,15520,9571,141760,200805,4220,1088,186913,23.9,1985419,-231871
+"3 Brisbane St, Kingston",775000,"5% deposit, split loan",5,own,split,True,,45.5,56,82246,773270,15520,37020,64260,278305,5034,1088,260827,30.3,1976313,-240977
+"3 Brisbane St, Kingston",775000,"5% deposit, 5% Deposit Scheme, fixed loan",5,fhbg,fix,True,,45.3,56,153073,736250,15520,0,64260,278305,4746,1088,262385,31.5,1984201,-233089
+"11/133 Chatswood Rd, Daisy Hill",790000,"25% deposit, fixed loan",25,own,fix,True,,44.7,56,116934,592500,19665,0,227201,115364,3664,1252,102552,13.8,1975897,-241393
+"31 Brandon St, Marsden",810000,"10% deposit, variable with offset",10,own,var,True,,44.4,58,83850,747808,22300,18808,113429,229135,4801,1058,213235,25.5,1989726,-227564
+"3 Brisbane St, Kingston",775000,"30% deposit, fixed loan",30,own,fix,True,,44.4,53,103018,542500,15520,0,258010,84555,3319,1088,74379,10.8,2026847,-190443
+"11/133 Chatswood Rd, Daisy Hill",790000,"10% deposit, variable with offset",10,own,var,True,,44.4,57,77614,729344,19665,18344,108701,233864,4682,1252,217493,25.8,1969421,-247869
+"31 Brandon St, Marsden",810000,"10% deposit, split loan",10,own,split,True,,43.9,58,84903,747808,22300,18808,113429,229135,4769,1058,213425,25.6,1990193,-227097
+"11/133 Chatswood Rd, Daisy Hill",790000,"10% deposit, split loan",10,own,split,True,,43.9,57,79490,729344,19665,18344,108701,233864,4651,1252,217678,25.9,1969308,-247982
+"31 Brandon St, Marsden",810000,"25% deposit, fixed loan",25,own,fix,True,,43.8,58,121334,607500,22300,0,234929,107635,3756,1058,95339,13.0,1998386,-218904
+"31 Brandon St, Marsden",810000,"20% deposit, fixed loan",20,own,fix,True,,43.7,58,129404,648000,22300,0,194429,148135,4007,1058,134928,17.8,1992963,-224327
+"3 Brisbane St, Kingston",775000,"10% deposit, fixed loan",10,own,fix,True,,43.6,57,145499,715496,15520,17996,103010,239555,4518,1088,224438,27.7,1964857,-252433
+"11/133 Chatswood Rd, Daisy Hill",790000,"20% deposit, fixed loan",20,own,fix,True,,43.6,57,124776,632000,19665,0,187701,154864,3908,1252,141164,18.4,1970614,-246676
+"31 Brandon St, Marsden",810000,"15% deposit, 5% Deposit Scheme, fixed loan",15,fhbg,fix,True,,41.6,59,142396,688500,22300,0,153929,188635,4347,1058,173972,22.0,1980721,-236569
+"11/133 Chatswood Rd, Daisy Hill",790000,"15% deposit, 5% Deposit Scheme, fixed loan",15,fhbg,fix,True,,41.5,58,137321,671500,19665,0,148201,194364,4240,1252,179243,22.4,1958757,-258532
+"31 Brandon St, Marsden",810000,"10% deposit, 5% Deposit Scheme, fixed loan",10,fhbg,fix,True,,41.5,59,150777,729000,22300,0,113429,229135,4603,1058,213528,26.2,1974891,-242399
+"11/133 Chatswood Rd, Daisy Hill",790000,"10% deposit, 5% Deposit Scheme, fixed loan",10,fhbg,fix,True,,41.4,58,145473,711000,19665,0,108701,233864,4489,1252,217823,26.4,1953078,-264212
+"11/133 Chatswood Rd, Daisy Hill",790000,"5% deposit, variable with offset",5,own,var,True,,40.4,59,87437,788155,19665,37655,69201,273364,5164,1252,254099,28.5,1930324,-286966
+"31 Brandon St, Marsden",810000,"15% deposit, fixed loan",15,own,fix,True,,40.1,60,145670,698504,22300,10004,153929,188635,4410,1058,173590,21.8,1962847,-254443
+"11/133 Chatswood Rd, Daisy Hill",790000,"15% deposit, fixed loan",15,own,fix,True,,40.1,59,140412,681257,19665,9757,148201,194364,4302,1252,178871,22.2,1941351,-275939
+"31 Brandon St, Marsden",810000,"5% deposit, 5% Deposit Scheme, fixed loan",5,fhbg,fix,True,,39.9,60,164742,769500,22300,0,72929,269635,4960,1058,252470,29.6,1961373,-255917
+"11/133 Chatswood Rd, Daisy Hill",790000,"5% deposit, split loan",5,own,split,True,,39.8,59,89154,788155,19665,37655,69201,273364,5131,1252,254301,28.6,1930339,-286951
+"11/133 Chatswood Rd, Daisy Hill",790000,"5% deposit, 5% Deposit Scheme, fixed loan",5,fhbg,fix,True,,39.8,59,158955,750500,19665,0,69201,273364,4838,1252,255804,29.8,1939986,-277304
+"31 Brandon St, Marsden",810000,"5% deposit, variable with offset",5,own,var,True,,39.2,61,94355,808108,22300,38608,72929,269635,5295,1058,250768,28.3,1949358,-267932
+"31 Brandon St, Marsden",810000,"5% deposit, split loan",5,own,split,True,,38.8,61,95216,808108,22300,38608,72929,269635,5261,1058,250975,28.5,1949992,-267297
+"3 Brisbane St, Kingston",775000,"5% deposit, fixed loan",5,own,fix,True,,38.1,60,165101,773270,15520,37020,64260,278305,4985,1088,260942,30.4,1917643,-299647
+"11/133 Chatswood Rd, Daisy Hill",790000,"10% deposit, fixed loan",10,own,fix,True,,38.0,60,151396,729344,19665,18344,108701,233864,4605,1252,217123,26.0,1920323,-296967
+"31 Brandon St, Marsden",810000,"10% deposit, fixed loan",10,own,fix,True,,37.0,62,157057,747808,22300,18808,113429,229135,4722,1058,212810,25.7,1941254,-276036
+"11/133 Chatswood Rd, Daisy Hill",790000,"30% deposit, variable with offset",30,own,var,True,,35.6,54,67701,553000,19665,0,266701,75864,3441,1252,66940,9.3,2007767,-209523
+"11/133 Chatswood Rd, Daisy Hill",790000,"30% deposit, split loan",30,own,split,True,,35.4,54,67724,553000,19665,0,266701,75864,3418,1252,67078,9.4,2008661,-208629
+"11/133 Chatswood Rd, Daisy Hill",790000,"5% deposit, fixed loan",5,own,fix,True,,32.5,63,172112,788155,19665,37655,69201,273364,5081,1252,254337,28.8,1872021,-345269
+"31 Brandon St, Marsden",810000,"5% deposit, fixed loan",5,own,fix,True,,31.4,65,178692,808108,22300,38608,72929,269635,5209,1058,250966,28.6,1891556,-325734
+"11/133 Chatswood Rd, Daisy Hill",790000,"30% deposit, fixed loan",30,own,fix,True,,30.1,56,107194,553000,19665,0,266701,75864,3383,1252,64159,9.0,1983865,-233425
+"31 Brandon St, Marsden",810000,"30% deposit, variable with offset",30,own,var,True,,29.6,56,73231,567000,22300,0,275429,67135,3528,1058,58871,8.3,2029387,-187903
+"31 Brandon St, Marsden",810000,"30% deposit, split loan",30,own,split,True,,29.4,56,72741,567000,22300,0,275429,67135,3504,1058,59013,8.4,2030624,-186666
+"31 Brandon St, Marsden",810000,"30% deposit, fixed loan",30,own,fix,True,,25.1,57,111271,567000,22300,0,275429,67135,3469,1058,55973,8.0,2006598,-210692
+"3 Brisbane St, Kingston",775000,"35% deposit, variable with offset",35,own,var,False,cash,,51,60907,503750,15520,0,296760,45805,3135,1088,39724,5.9,2052675,-164614
+"3 Brisbane St, Kingston",775000,"35% deposit, split loan",35,own,split,False,cash,,51,61421,503750,15520,0,296760,45805,3114,1088,39850,5.9,2053180,-164110
+"3 Brisbane St, Kingston",775000,"35% deposit, fixed loan",35,own,fix,False,cash,,53,95530,503750,15520,0,296760,45805,3082,1088,36486,5.5,2031825,-185465
+"3 Brisbane St, Kingston",775000,"40% deposit, variable with offset",40,own,var,False,cash,,51,60907,465000,15520,0,335510,7055,2893,1088,2421,0.4,2052675,-164614
+"3 Brisbane St, Kingston",775000,"40% deposit, split loan",40,own,split,False,cash,,51,60969,465000,15520,0,335510,7055,2874,1088,2537,0.4,2053404,-163885
+"3 Brisbane St, Kingston",775000,"40% deposit, fixed loan",40,own,fix,False,cash; shock,,52,88056,465000,15520,0,335510,7055,2845,1088,-723,0.0,2036799,-180490
+"11/133 Chatswood Rd, Daisy Hill",790000,"35% deposit, variable with offset",35,own,var,False,cash,,54,67701,513500,19665,0,306201,36364,3195,1252,28915,4.2,2007767,-209523
+"11/133 Chatswood Rd, Daisy Hill",790000,"35% deposit, split loan",35,own,split,False,cash,,54,67320,513500,19665,0,306201,36364,3174,1252,29043,4.2,2008852,-208438
+"11/133 Chatswood Rd, Daisy Hill",790000,"35% deposit, fixed loan",35,own,fix,False,cash,,56,99502,513500,19665,0,306201,36364,3142,1252,25532,3.7,1988951,-228339
+"11/133 Chatswood Rd, Daisy Hill",790000,"40% deposit, variable with offset",40,own,var,False,cash; shock,,54,67701,474000,19665,0,345701,-3136,2949,1252,-9110,0.0,2007767,-209523
+"11/133 Chatswood Rd, Daisy Hill",790000,"40% deposit, split loan",40,own,split,False,cash; shock,,54,67043,474000,19665,0,345701,-3136,2930,1252,-8992,0.0,2008962,-208328
+"11/133 Chatswood Rd, Daisy Hill",790000,"40% deposit, fixed loan",40,own,fix,False,cash; shock,,55,91847,474000,19665,0,345701,-3136,2900,1252,-8814,0.0,1994006,-223283
+"31 Brandon St, Marsden",810000,"35% deposit, variable with offset",35,own,var,False,cash,,56,73231,526500,22300,0,315929,26635,3276,1058,19883,2.9,2029387,-187903
+"31 Brandon St, Marsden",810000,"35% deposit, split loan",35,own,split,False,cash,,56,72462,526500,22300,0,315929,26635,3254,1058,20015,2.9,2030733,-186556
+"31 Brandon St, Marsden",810000,"35% deposit, fixed loan",35,own,fix,False,cash,,57,103365,526500,22300,0,315929,26635,3221,1058,16369,2.4,2011817,-205473
+"31 Brandon St, Marsden",810000,"40% deposit, variable with offset",40,own,var,False,cash; shock,,56,73231,486000,22300,0,356429,-13865,3024,1058,-19105,0.0,2029387,-187903
+"31 Brandon St, Marsden",810000,"40% deposit, split loan",40,own,split,False,cash; shock,,56,72292,486000,22300,0,356429,-13865,3004,1058,-18983,0.0,2030774,-186516
+"31 Brandon St, Marsden",810000,"40% deposit, fixed loan",40,own,fix,False,cash; shock,,57,95744,486000,22300,0,356429,-13865,2973,1058,-18801,0.0,2016785,-200505
+"1 Cornwall Cl, Springwood",1750000,"5% deposit, variable with offset",5,own,var,False,bank; rate,,255,1509371,1745912,73975,83412,175981,166584,11440,1417,81354,5.3,1085313,-1131977
+"1 Cornwall Cl, Springwood",1750000,"5% deposit, split loan",5,own,split,False,bank; rate,,254,1496962,1745912,73975,83412,175981,166584,11366,1417,86061,5.6,1091203,-1126087
+"1 Cornwall Cl, Springwood",1750000,"5% deposit, fixed loan",5,own,fix,False,bank; rate,,257,1553299,1745912,73975,83412,175981,166584,11254,1417,71918,4.7,1072012,-1145278
+"1 Cornwall Cl, Springwood",1750000,"5% deposit, 5% Deposit Scheme, variable with offset",5,fhbg,var,False,scheme; bank; rate,,232,1266366,1662500,73975,0,175981,166584,10894,1417,106216,7.2,1250461,-966829
+"1 Cornwall Cl, Springwood",1750000,"5% deposit, 5% Deposit Scheme, split loan",5,fhbg,split,False,scheme; bank; rate,,232,1255994,1662500,73975,0,175981,166584,10823,1417,108468,7.4,1256070,-961220
+"1 Cornwall Cl, Springwood",1750000,"5% deposit, 5% Deposit Scheme, fixed loan",5,fhbg,fix,False,scheme; bank; rate,,234,1312501,1662500,73975,0,175981,166584,10717,1417,94546,6.5,1234707,-982583
+"1 Cornwall Cl, Springwood",1750000,"10% deposit, variable with offset",10,own,var,False,bank; rate,,237,1291851,1618193,73975,43193,263481,79084,10388,1417,27468,1.9,1204503,-1012787
+"1 Cornwall Cl, Springwood",1750000,"10% deposit, split loan",10,own,split,False,bank; rate,,236,1281838,1618193,73975,43193,263481,79084,10320,1417,27878,2.0,1209867,-1007423
+"1 Cornwall Cl, Springwood",1750000,"10% deposit, fixed loan",10,own,fix,False,bank; rate,,237,1299420,1618193,73975,43193,263481,79084,10217,1417,16458,1.2,1204730,-1012559
+"1 Cornwall Cl, Springwood",1750000,"10% deposit, 5% Deposit Scheme, variable with offset",10,fhbg,var,False,scheme; bank; rate,,226,1183015,1575000,73975,0,263481,79084,10111,1417,29132,2.1,1288338,-928952
+"1 Cornwall Cl, Springwood",1750000,"10% deposit, 5% Deposit Scheme, split loan",10,fhbg,split,False,scheme; bank; rate,,226,1173841,1575000,73975,0,263481,79084,10044,1417,29531,2.1,1293559,-923731
+"1 Cornwall Cl, Springwood",1750000,"10% deposit, 5% Deposit Scheme, fixed loan",10,fhbg,fix,False,scheme; bank; rate,,226,1193237,1575000,73975,0,263481,79084,9945,1417,25173,1.8,1287387,-929903
+"1 Cornwall Cl, Springwood",1750000,"15% deposit, variable with offset",15,own,var,False,cash; bank; shock; rate,,232,1239359,1510313,73975,22813,350981,-8416,9696,1417,-55876,0.0,1244060,-973230
+"1 Cornwall Cl, Springwood",1750000,"15% deposit, split loan",15,own,split,False,cash; bank; shock; rate,,231,1230279,1510313,73975,22813,350981,-8416,9632,1417,-55494,0.0,1249067,-968223
+"1 Cornwall Cl, Springwood",1750000,"15% deposit, fixed loan",15,own,fix,False,cash; bank; shock; rate,,230,1218243,1510313,73975,22813,350981,-8416,9536,1417,-54920,0.0,1255949,-961340
+"1 Cornwall Cl, Springwood",1750000,"15% deposit, 5% Deposit Scheme, variable with offset",15,fhbg,var,False,scheme; cash; bank; shock; rate,,226,1183015,1487500,73975,0,350981,-8416,9549,1417,-54998,0.0,1288338,-928952
+"1 Cornwall Cl, Springwood",1750000,"15% deposit, 5% Deposit Scheme, split loan",15,fhbg,split,False,scheme; cash; bank; shock; rate,,226,1174351,1487500,73975,0,350981,-8416,9486,1417,-54621,0.0,1293269,-924021
+"1 Cornwall Cl, Springwood",1750000,"15% deposit, 5% Deposit Scheme, fixed loan",15,fhbg,fix,False,scheme; cash; bank; shock; rate,,225,1163629,1487500,73975,0,350981,-8416,9392,1417,-54056,0.0,1299737,-917553
+"1 Cornwall Cl, Springwood",1750000,"20% deposit, variable with offset",20,own,var,False,cash; bank; shock; rate,,221,1106295,1400000,73975,0,438481,-95916,8803,1417,-138020,0.0,1325351,-891939
+"1 Cornwall Cl, Springwood",1750000,"20% deposit, split loan",20,own,split,False,cash; bank; shock; rate,,220,1098649,1400000,73975,0,438481,-95916,8744,1417,-137669,0.0,1329911,-887378
+"1 Cornwall Cl, Springwood",1750000,"20% deposit, fixed loan",20,own,fix,False,cash; bank; shock; rate,,219,1087216,1400000,73975,0,438481,-95916,8656,1417,-137141,0.0,1336752,-880538
+"1 Cornwall Cl, Springwood",1750000,"25% deposit, variable with offset",25,own,var,False,cash; bank; shock; rate,,221,1106295,1312500,73975,0,525981,-183416,8253,1417,-222219,0.0,1325351,-891939
+"1 Cornwall Cl, Springwood",1750000,"25% deposit, split loan",25,own,split,False,cash; bank; shock; rate,,220,1099125,1312500,73975,0,525981,-183416,8198,1417,-221889,0.0,1329626,-887664
+"1 Cornwall Cl, Springwood",1750000,"25% deposit, fixed loan",25,own,fix,False,cash; bank; shock; rate,,219,1088402,1312500,73975,0,525981,-183416,8115,1417,-221395,0.0,1336039,-881251
+"1 Cornwall Cl, Springwood",1750000,"30% deposit, variable with offset",30,own,var,False,cash; shock,,218,1070151,1225000,73975,0,613481,-270916,7622,1417,-305937,0.0,1343539,-873750
+"1 Cornwall Cl, Springwood",1750000,"30% deposit, split loan",30,own,split,False,cash; shock,,218,1063655,1225000,73975,0,613481,-270916,7571,1417,-305630,0.0,1347495,-869795
+"1 Cornwall Cl, Springwood",1750000,"30% deposit, fixed loan",30,own,fix,False,cash; shock,,217,1053953,1225000,73975,0,613481,-270916,7495,1417,-305171,0.0,1353428,-863862
+"1 Cornwall Cl, Springwood",1750000,"35% deposit, variable with offset",35,own,var,False,cash; shock,,218,1070151,1137500,73975,0,700981,-358416,7078,1417,-390170,0.0,1343539,-873750
+"1 Cornwall Cl, Springwood",1750000,"35% deposit, split loan",35,own,split,False,cash; shock,,218,1064119,1137500,73975,0,700981,-358416,7031,1417,-389886,0.0,1347212,-870078
+"1 Cornwall Cl, Springwood",1750000,"35% deposit, fixed loan",35,own,fix,False,cash; shock,,217,1055107,1137500,73975,0,700981,-358416,6959,1417,-389459,0.0,1352722,-864568
+"1 Cornwall Cl, Springwood",1750000,"40% deposit, variable with offset",40,own,var,False,cash; shock,,218,1070151,1050000,73975,0,788481,-445916,6533,1417,-474403,0.0,1343539,-873750
+"1 Cornwall Cl, Springwood",1750000,"40% deposit, split loan",40,own,split,False,cash; shock,,218,1064583,1050000,73975,0,788481,-445916,6490,1417,-474141,0.0,1346930,-870360
+"1 Cornwall Cl, Springwood",1750000,"40% deposit, fixed loan",40,own,fix,False,cash; shock,,217,1056261,1050000,73975,0,788481,-445916,6424,1417,-473747,0.0,1352015,-865275
+What if: house and land package,745000,"40% deposit, variable with offset",40,own,var,False,cash,,41,26819,447000,0,0,305941,36624,2781,558,36624,6.3,2240918,23628
+What if: house and land package,745000,"40% deposit, split loan",40,own,split,False,cash,,41,41422,447000,0,0,305941,36624,2763,558,36624,6.3,2230955,13665
+What if: house and land package,745000,"40% deposit, fixed loan",40,own,fix,False,cash,,43,87476,447000,0,0,305941,36624,2735,558,36624,6.3,2201694,-15596

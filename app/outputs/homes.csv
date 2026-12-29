@@ -1,0 +1,8 @@
+home,price,plan,deposit_pct,funding,loan_type,passes,fails,score,months_to_mortgage_free,total_interest,loan,duty,lmi,upfront_cash,left_after_settlement,loan_payment_month,home_costs_month,lowest_cash_in_pay_cut,runway_months,wealth_at_end,vs_renting
+"30/18 Magellan Rd, Springwood",575000,"20% deposit, variable with offset",20,own,var,True,,90.6,27,15751,460000,0,0,124058,218506,2892,667,216450,35.7,2248347,31057
+"3 Brisbane St, Kingston",775000,"20% deposit, variable with offset",20,own,var,True,,54.7,51,62038,620000,15520,0,180510,162055,3898,1088,151390,20.2,2051110,-166180
+"11/133 Chatswood Rd, Daisy Hill",790000,"20% deposit, variable with offset",20,own,var,True,,49.1,54,68971,632000,19665,0,187701,154864,3974,1252,142742,18.5,2006032,-211258
+"31 Brandon St, Marsden",810000,"20% deposit, variable with offset",20,own,var,True,,48.2,56,74616,648000,22300,0,194429,148135,4075,1058,136592,17.9,2027512,-189778
+"1 Cornwall Cl, Springwood",1750000,"20% deposit, variable with offset",20,own,var,False,cash; bank; shock; rate,,221,1106295,1400000,73975,0,438481,-95916,8803,1417,-138020,0.0,1325351,-891939
+What if: a new townhouse,680000,"20% deposit, variable with offset",20,own,var,True,,81.8,35,27816,544000,0,0,145524,197041,3421,725,197041,29.6,2242819,25529
+What if: house and land package,745000,"20% deposit, variable with offset",20,own,var,True,,75.4,41,27289,596000,0,0,156941,185624,3748,558,185624,27.3,2240238,22948
