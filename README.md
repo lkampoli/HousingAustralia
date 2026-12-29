@@ -12,6 +12,26 @@ A Brisbane first-home planner for an owner-occupied purchase from **April 2027**
 
 For the $750,000 established-home example, five months of saving gives a projected **$369,734** on 27 April. After the 20% deposit and purchase costs, that leaves **$198,959** for the offset.
 
+## Interactive planner app
+
+Download or clone this repository, then open [`app/planner.html`](app/planner.html) in any browser. It works offline with nothing to install. (GitHub shows the file's code rather than running it.)
+
+- Change your income, savings, loan, timing and growth assumptions, and their likely ranges. Every plot updates as you move a slider.
+- Compare homes, or add your own, and see the best deposit and loan for each.
+- Get a walk-away price, cash needed at settlement, a mortgage-free date and a comparison with renting.
+- Test the plan against pay cuts, rate rises and 400 simulated futures.
+- Save scenarios, export a CSV or print a report.
+
+![Homes compared by payoff time, interest, cash left and wealth against renting](app/outputs/1_homes_compared.png)
+
+To regenerate the CSV files and figures in `app/outputs/` (needs Python with `matplotlib`):
+
+```
+python3 app/first_home_pareto.py
+```
+
+See the [app guide](app/README.md) for the assumptions, tests and what changed from version 3.
+
 ## Using and rebuilding the planner
 
 Open the April workbook in Excel or LibreOffice to change **Setup**, **Savings** or **Offers** and recalculate the formula sheets. **Sweep**, **Sensitivity**, **Scenarios**, **RentVsBuy**, **Runway** and **Audit** are snapshots. Regenerate them when their inputs change.
